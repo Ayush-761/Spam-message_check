@@ -27,16 +27,15 @@
 ### Tech Stack
 
 **Languages**
-
-![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=3776AB)
-![C](https://img.shields.io/badge/C-111111?style=flat-square&logo=c&logoColor=A8B9CC)
-![Java](https://img.shields.io/badge/Java-111111?style=flat-square&logo=openjdk&logoColor=ED8B00)
+[![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=3776AB)](https://www.python.org/)
+[![C](https://img.shields.io/badge/C-111111?style=flat-square&logo=c&logoColor=A8B9CC)](https://www.open-std.org/jtc1/sc22/wg14/)
+[![Java](https://img.shields.io/badge/Java-111111?style=flat-square&logo=openjdk&logoColor=ED8B00)](https://dev.java/)
 
 **Data Science & Databases**
 
-![Pandas](https://img.shields.io/badge/Pandas-111111?style=flat-square&logo=pandas&logoColor=150458)
-![NumPy](https://img.shields.io/badge/NumPy-111111?style=flat-square&logo=numpy&logoColor=013243)
-![DBMS](https://img.shields.io/badge/DBMS-111111?style=flat-square&logo=mysql&logoColor=4479A1)
+[![Pandas](https://img.shields.io/badge/Pandas-111111?style=flat-square&logo=pandas&logoColor=150458)](https://pandas.pydata.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-111111?style=flat-square&logo=numpy&logoColor=013243)](https://numpy.org/)
+[![DBMS](https://img.shields.io/badge/DBMS-111111?style=flat-square&logo=mysql&logoColor=4479A1)](https://www.mysql.com/)
 
 ---
 
